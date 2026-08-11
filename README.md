@@ -4,7 +4,7 @@ A pip-installable CLI that turns a stack trace or error log into a plain-English
 root cause and a concrete fix. Works on any language's traceback format — it's
 just text in, structured answer out.
 
-![explain-error demo](explain-error-demo.svg)
+![explain-error demo](explain-error-demo.gif)
 
 ## Why it's built this way
 

@@ -1,6 +1,6 @@
 [project]
 name = "explain-error"
-version = "0.1.0"
+version = "0.1.1"
 description = "Paste a stack trace or error log, get the root cause and a fix - any language."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -20,3 +20,9 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["explain_error"]
+[tool.hatch.build]
+exclude = [
+  "venv/",
+  "**/__pycache__",
+  "*.pyc",
+]
